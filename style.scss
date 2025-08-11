@@ -1,0 +1,345 @@
+@import 'variables';
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+header {
+    height: 250px;
+    margin-bottom: 60px;
+
+    & h1 {
+        font-family: $title_font_family;
+        font-size: 90px;
+        font-weight: lighter;
+        text-align: center;
+    }
+
+    & ul {
+        font-weight: 900;
+        color: black;
+        margin-left: 250px;
+        justify-content: space-evenly;
+        display: flex;
+        flex-wrap: nowrap;
+        list-style: none;
+        flex-direction: row;
+        font-family: $button_font_family;
+        margin-top: -7px;
+    }
+
+    & a {
+        color: #000;
+        text-decoration: none;
+    }
+}
+
+main {
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+article {
+    margin-bottom: 150px;
+    text-align: justify;
+
+    & div {
+        float: left;
+        margin-right: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    & p {
+
+        font-family: $text_font_family;
+        font-size: 20px;
+        line-height: 37px;
+        margin-left: 40px;
+        // text-indent: 1em;
+        margin-right: 40px;
+        margin-bottom: 1rem;
+
+    }
+
+    & h1 {
+        margin-bottom: 30px;
+        font-family: $topico_font_family;
+        font-size: 50px;
+        color: $title_color;
+        text-indent: 1em;
+    }
+
+    & img {
+        width: 500px;
+        height: 300px;
+        margin-left: 40px;
+    }
+
+    & section {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+footer {
+    & div {
+        background-color: $footer_color;
+        height: 30px;
+
+        & p {
+            font-family: $rodape_font_family;
+            font-size: 20px;
+            margin-left: 10px;
+        }
+    }
+
+    & ul {
+        height: 5em;
+        background-color: $title_color;
+        font-size: 20px;
+        color: black;
+        justify-content: space-evenly;
+        display: flex;
+        flex-wrap: nowrap;
+        list-style: none;
+        flex-direction: row;
+        font-family: $button_font_family;
+        margin-top: 0px;
+
+        & li {
+            margin-top: 45px;
+
+            & a {
+                color: #000;
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+#ref {
+
+    & h1 {
+        margin-top: -230px;
+        font-size: 70px;
+    }
+
+    & p {
+        font-size: 1.12em;
+    }
+
+    & a {
+        text-decoration: none;
+        color: #000;
+
+        & img {
+            width: 50px;
+            height: 50px;
+            margin-left: 75rem;
+            margin-top: 2rem;
+        }
+    }
+}
+
+#sobrenos {
+    & h1 {
+        align-items: center;
+        margin-top: -125px;
+        margin-bottom: -80px;
+        margin-left: 400px;
+        font-size: 70px;
+    }
+
+    & img {
+        height: 300px;
+        width: 300px;
+    }
+
+    & a {
+        & img {
+            width: 50px;
+            height: 50px;
+            margin-left: 1100px;
+            margin-top: 20px;
+        }
+    }
+
+    & article {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 65px;
+        align-items: center;
+        text-align: center;
+        margin-left: 150px;
+    }
+
+    & p {
+        font-size: 30px;
+    }
+}
+
+#grafico {
+    & a {
+        & img {
+            width: 50px;
+            height: 50px;
+            margin-left: 1100px;
+            margin-top: 20px;
+            margin-bottom: -8px;
+        }
+    }
+
+    & img {
+        margin-top: -150px;
+        width: 1300px;
+        height: 600px;
+    }
+}
+
+@keyframes scale-up-center {
+    0% {
+        -webkit-transform: scale(0.5);
+        transform: scale(0.5);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+
+.animacao a:hover {
+    // transform: scale(1.1);
+    font-size: 18px;
+}
+
+
+.animacao a {
+    animation: 3s infinite;
+}
+
+
+.animacao a {
+    transition: transform 0.3s;
+}
+
+
+@-webkit-keyframes link {
+    0% {
+        -webkit-transform: scale(0.5);
+        transform: scale(0.5);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+@keyframes link {
+    0% {
+        -webkit-transform: scale(0.5);
+        transform: scale(0.5);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+.shadow-drop-center {
+    -webkit-animation: shadow-drop-center 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+    animation: shadow-drop-center 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+@-webkit-keyframes shadow-drop-center {
+    0% {
+        -webkit-box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+    }
+
+    100% {
+        -webkit-box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.35);
+        box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.35);
+    }
+}
+
+@keyframes shadow-drop-center {
+    0% {
+        -webkit-box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+    }
+
+    100% {
+
+        -webkit-box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.35);
+        box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.35);
+    }
+}
+
+.scale-up-center {
+    -webkit-animation: scale-up-center 0.8s cubic-bezier(0.390, 0.575, 0.565, 1.000) infinite alternate-reverse both;
+    animation: scale-up-center 0.8s cubic-bezier(0.390, 0.575, 0.565, 1.000) infinite alternate-reverse both;
+}
+
+@-webkit-keyframes scale-up-center {
+    0% {
+        -webkit-transform: scale(0.5);
+        transform: scale(0.5);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+@keyframes scale-up-center {
+    0% {
+        -webkit-transform: scale(0.5);
+        transform: scale(0.5);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+.animation {
+    -webkit-animation: scale-up-center 3s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+    animation: scale-up-center 3s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+}
+
+@-webkit-keyframes animation {
+    0% {
+        -webkit-transform: scale(0.5);
+        transform: scale(0.5);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+@keyframes scale-up-center {
+    0% {
+        -webkit-transform: scale(0.5);
+        transform: scale(0.5);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}

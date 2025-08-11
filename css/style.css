@@ -1,0 +1,232 @@
+@import url("https://fonts.googleapis.com/css2?family=Jockey+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Jomolhari&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap");
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
+header {
+  height: 250px;
+  margin-bottom: 60px;
+}
+header h1 {
+  font-family: "Inknut Antiqua";
+  font-size: 90px;
+  font-weight: lighter;
+  text-align: center;
+}
+header ul {
+  font-weight: 900;
+  color: black;
+  margin-left: 250px;
+  justify-content: space-evenly;
+  display: flex;
+  flex-wrap: nowrap;
+  list-style: none;
+  flex-direction: row;
+  font-family: "Nanum Myeongjo";
+  margin-top: -7px;
+}
+header a {
+  color: #000;
+  text-decoration: none;
+}
+
+main {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+article {
+  margin-bottom: 150px;
+  text-align: justify;
+}
+article div {
+  float: left;
+  margin-right: 3rem;
+  margin-bottom: 1rem;
+}
+article p {
+  font-family: "Jomolhari";
+  font-size: 20px;
+  line-height: 37px;
+  margin-left: 40px;
+  margin-right: 40px;
+  margin-bottom: 1rem;
+}
+article h1 {
+  margin-bottom: 30px;
+  font-family: "Jockey One";
+  font-size: 50px;
+  color: #AC9B29;
+  text-indent: 1em;
+}
+article img {
+  width: 500px;
+  height: 300px;
+  margin-left: 40px;
+}
+article section {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+footer div {
+  background-color: #E1FF2A;
+  height: 30px;
+}
+footer div p {
+  font-family: "Josefin Slab";
+  font-size: 20px;
+  margin-left: 10px;
+}
+footer ul {
+  height: 5em;
+  background-color: #AC9B29;
+  font-size: 20px;
+  color: black;
+  justify-content: space-evenly;
+  display: flex;
+  flex-wrap: nowrap;
+  list-style: none;
+  flex-direction: row;
+  font-family: "Nanum Myeongjo";
+  margin-top: 0px;
+}
+footer ul li {
+  margin-top: 45px;
+}
+footer ul li a {
+  color: #000;
+  text-decoration: none;
+}
+
+#ref h1 {
+  margin-top: -230px;
+  font-size: 70px;
+}
+#ref p {
+  font-size: 1.12em;
+}
+#ref a {
+  text-decoration: none;
+  color: #000;
+}
+#ref a img {
+  width: 50px;
+  height: 50px;
+  margin-left: 75rem;
+  margin-top: 2rem;
+}
+
+#sobrenos h1 {
+  align-items: center;
+  margin-top: -125px;
+  margin-bottom: -80px;
+  margin-left: 400px;
+  font-size: 70px;
+}
+#sobrenos img {
+  height: 300px;
+  width: 300px;
+}
+#sobrenos a img {
+  width: 50px;
+  height: 50px;
+  margin-left: 1100px;
+  margin-top: 20px;
+}
+#sobrenos article {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 65px;
+  align-items: center;
+  text-align: center;
+  margin-left: 150px;
+}
+#sobrenos p {
+  font-size: 30px;
+}
+
+#grafico a img {
+  width: 50px;
+  height: 50px;
+  margin-left: 1100px;
+  margin-top: 20px;
+  margin-bottom: -8px;
+}
+#grafico img {
+  margin-top: -150px;
+  width: 1300px;
+  height: 600px;
+}
+
+@keyframes scale-up-center {
+  0% {
+    transform: scale(0.5);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.animacao a:hover {
+  font-size: 18px;
+}
+
+.animacao a {
+  animation: 3s infinite;
+}
+
+.animacao a {
+  transition: transform 0.3s;
+}
+@keyframes link {
+  0% {
+    transform: scale(0.5);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.shadow-drop-center {
+  animation: shadow-drop-center 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+@keyframes shadow-drop-center {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.35);
+  }
+}
+.scale-up-center {
+  animation: scale-up-center 0.8s cubic-bezier(0.39, 0.575, 0.565, 1) infinite alternate-reverse both;
+}
+@keyframes scale-up-center {
+  0% {
+    transform: scale(0.5);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.animation {
+  animation: scale-up-center 3s cubic-bezier(0.39, 0.575, 0.565, 1) both;
+}
+@keyframes scale-up-center {
+  0% {
+    transform: scale(0.5);
+  }
+  100% {
+    transform: scale(1);
+  }
+}/*# sourceMappingURL=style.css.map */

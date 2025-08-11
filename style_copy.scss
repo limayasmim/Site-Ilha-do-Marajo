@@ -1,0 +1,110 @@
+@import 'variables';
+
+body{
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+header {
+    height: 250px;
+    margin-bottom: 60px;
+    
+    & h1 {
+        font-family: $title_font_family;
+        font-size: 90px;
+        font-weight: lighter;
+        text-align: center;
+    }
+
+    & ul {
+        font-weight: 900;
+        color: black;
+        margin-top: -70px;
+        margin-left: 200px;
+        justify-content: space-evenly;
+        display: flex;
+        flex-wrap: nowrap;
+        list-style: none;
+        flex-direction: row;
+        font-family: $button_font_family;        
+    }
+    
+    & a {
+        color: #000;
+        text-decoration: none;
+    }
+}
+main{
+    margin-left: 10%;
+    margin-right: 10%;
+}
+article {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+    background-color: $noticia_color;
+
+    & p {
+        font-family: $text_font_family;
+        font-size: 20px;
+        line-height: 37px;
+        margin-left: 40px;
+        text-indent: 1em;
+        margin-right: 40px;
+    }
+
+    & h1 {
+        margin-bottom: 30px;
+        font-family: $topico_font_family;
+        font-size: 50px;
+        color: $title_color;
+        text-indent: 1em;
+    }
+
+    & img {
+        width: 500px;
+        height: 300px;
+        margin-left: 40px;
+    }
+
+    & section {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+}
+footer {
+    & div {
+        background-color: $footer_color;
+        height: 30px;
+
+        & p {
+            font-family: $rodape_font_family;
+            font-size: 20px;
+            margin-left: 10px;
+        }
+    }
+
+    & ul {
+        height: 5em;
+        background-color: $title_color;
+        font-weight: 900;
+        color: black;
+        justify-content: space-evenly;
+        display: flex;
+        flex-wrap: nowrap;
+        list-style: none;
+        flex-direction: row;
+        font-family: $button_font_family;
+        margin-top: 0px;
+
+        & li {
+            margin-top: 30px;
+            
+            & a {
+                color: #000;
+                text-decoration: none;
+            }
+        }
+    }
+}
